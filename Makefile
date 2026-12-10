@@ -5,6 +5,13 @@ financial:
 financialClean:
 	rm -f ./Financial
 
+statistics:
+	g++ -o Statistics ./Generics/minMaxMed.cpp
+	./Statistics
+
+statisticsClean:
+	rm -f ./Statistics 
+
 poke:
 	g++ -o Poke ./Pokemon/main.cpp
 
@@ -13,4 +20,5 @@ pokeClean:
 
 clean:
 	make financialClean
+	make statisticsClean
 	make pokeClean
